@@ -5,7 +5,7 @@
     <h1>
     <a href='https://instagram.com/sadra.rga'>SADRA.RGA</a>
   </h1>
-  <h4>Hi, I'm Sadra Rahimi — a Junior Frontend Developer who loves learning.</h4>
+  <h4>Hi, I'm Sadra Rahimi — a Junior web Developer who loves learning.</h4>
 </div>
 
 ##  My Expertise 
