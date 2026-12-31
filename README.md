@@ -10,7 +10,7 @@
 
 ##  My Expertise 
 
-<img src="https://skillicons.dev/icons?i=js,htm,css,django,git,github,py,c,js,cpp)](https://skillicons.dev"/>
+<img src="https://skillicons.dev/icons?i=js,html,css,django,git,github,py,c,js,cpp)](https://skillicons.dev)/>
 
 ## Socials:
 
